@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi Set Meja Kursi Custom</title>
+  <desc id="desc">Set meja makan kayu dengan dua kursi kayu yang dibuat custom.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#faf3e8"/>
+      <stop offset="1" stop-color="#e5d2ba"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5e4cf"/>
+      <stop offset="1" stop-color="#dcc0a0"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bd8554"/>
+      <stop offset="0.55" stop-color="#96613b"/>
+      <stop offset="1" stop-color="#6b4227"/>
+    </linearGradient>
+    <linearGradient id="woodDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c4e2f"/>
+      <stop offset="1" stop-color="#57351f"/>
+    </linearGradient>
+    <linearGradient id="woodLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d39c68"/>
+      <stop offset="1" stop-color="#9d673e"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="320" cy="196" r="206" fill="url(#sun)" opacity=".85"/>
+  <path d="M0 391h640v89H0Z" fill="#e1cdb4"/>
+  <path d="M0 391h640" stroke="#d0b699" stroke-width="1.5"/>
+  <ellipse cx="330" cy="410" rx="252" ry="28" fill="#38261a" opacity=".15" filter="url(#blur)"/>
+
+  <!-- left chair -->
+  <g>
+    <path d="M101 277 118 274 126 377 108 381Z" fill="url(#woodDark)"/>
+    <path d="M182 267 198 269 191 370 174 368Z" fill="url(#woodDark)"/>
+    <path d="M105 221 191 210 196 236 110 247Z" fill="url(#woodLight)"/>
+    <path d="M112 238 190 228 190 236 112 246Z" fill="#6f4429"/>
+    <path d="M126 244 131 351" stroke="#b77c4a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M156 240 161 347" stroke="#b77c4a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M101 277 198 267 203 286 106 297Z" fill="url(#wood)"/>
+    <path d="M107 297 197 287 201 301 111 312Z" fill="#6b4227"/>
+    <path d="M108 312 111 369" stroke="#d09a68" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+    <path d="M196 301 191 366" stroke="#d09a68" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+    <path d="M112 340 190 331" stroke="#74482c" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- right chair -->
+  <g>
+    <path d="M466 280 484 283 476 385 458 382Z" fill="url(#woodDark)"/>
+    <path d="M544 272 561 275 568 373 550 376Z" fill="url(#woodDark)"/>
+    <path d="M463 231 552 241 548 264 460 254Z" fill="url(#woodLight)"/>
+    <path d="M470 248 546 257 546 264 470 255Z" fill="#6f4429"/>
+    <path d="M480 255 475 357" stroke="#b77c4a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M513 258 520 361" stroke="#b77c4a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M458 280 553 291 548 309 454 298Z" fill="url(#wood)"/>
+    <path d="M454 298 548 309 547 323 453 312Z" fill="#6b4227"/>
+    <path d="M549 309 552 374" stroke="#d09a68" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+    <path d="M460 298 466 366" stroke="#d09a68" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+    <path d="M464 343 549 354" stroke="#74482c" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- table legs -->
+  <path d="M187 285 207 283 210 381 189 384Z" fill="url(#wood)"/>
+  <path d="M471 257 490 259 487 355 468 352Z" fill="url(#woodDark)"/>
+  <path d="M264 327 283 324 282 419 262 422Z" fill="url(#woodLight)"/>
+  <path d="M524 292 542 289 548 381 530 384Z" fill="url(#woodLight)"/>
+  <path d="M264 327 283 324 282 339 263 342Z" fill="#d8a16c" opacity=".6"/>
+  <path d="M524 292 542 289 542 302 524 305Z" fill="#d8a16c" opacity=".6"/>
+
+  <!-- table -->
+  <path d="M120 281 455 246 557 294 224 332Z" fill="url(#wood)"/>
+  <path d="M224 332 557 294 557 315 224 354Z" fill="#6a4025"/>
+  <path d="M120 281 224 332 224 354 120 302Z" fill="#56341e"/>
+  <path d="M120 281 455 246 557 294" fill="none" stroke="#ddaa77" stroke-width="2.4" opacity=".9"/>
+  <path d="M224 332 557 294" fill="none" stroke="#492b19" stroke-width="2" opacity=".55"/>
+
+  <g fill="none" stroke="#5d3821" stroke-linecap="round" opacity=".22">
+    <path d="M147 291 467 258" stroke-width="1.6"/>
+    <path d="M158 304 480 269" stroke-width="1.4"/>
+    <path d="M171 316 495 280" stroke-width="1.4"/>
+    <path d="M186 327 512 291" stroke-width="1.3"/>
+  </g>
+
+  <!-- centerpiece -->
+  <path d="M327 246c-3-19 1-33 11-46 3 17 3 32-1 46" fill="none" stroke="#62694b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M337 232c8-13 18-20 31-22-5 13-14 21-27 26" fill="#747b59"/>
+  <path d="M329 224c-9-9-14-19-14-31 10 5 17 15 20 27" fill="#68704f"/>
+  <path d="M315 246h27l-4 37c-1 7-18 7-19 0Z" fill="#d9c3a6"/>
+  <path d="M315 246h27l-1 8h-25Z" fill="#ebd9c0"/>
+  <path d="M361 271h46l-5 20c-2 8-32 8-34 0Z" fill="#f7f0e5"/>
+  <path d="M362 271h44" stroke="#c4a888" stroke-width="1.6"/>
+
+  <!-- floor accent -->
+  <path d="M169 420c77 8 183 7 302-4" stroke="#b39574" stroke-width="1.4" stroke-linecap="round" opacity=".5"/>
+</svg>

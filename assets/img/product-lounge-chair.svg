@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi Kursi Santai Kayu</title>
+  <desc id="desc">Kursi santai dengan rangka kayu dan bantalan kain berwarna krem.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fcf6ed"/>
+      <stop offset="1" stop-color="#e8d5bd"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0e2cf"/>
+      <stop offset="1" stop-color="#ddc5a8"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#be8755"/>
+      <stop offset="0.55" stop-color="#94603a"/>
+      <stop offset="1" stop-color="#684026"/>
+    </linearGradient>
+    <linearGradient id="woodLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d5a06a"/>
+      <stop offset="1" stop-color="#9c653d"/>
+    </linearGradient>
+    <linearGradient id="cushion" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#f7eddf"/>
+      <stop offset="1" stop-color="#d9c4a9"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <path d="M100 480V220C100 102 198 8 320 8s220 94 220 212v260Z" fill="url(#wall)" opacity=".75"/>
+  <circle cx="518" cy="112" r="58" fill="#f9efe2" opacity=".7"/>
+  <path d="M0 391h640v89H0Z" fill="#e3cfb6"/>
+  <path d="M0 391h640" stroke="#d0b698" stroke-width="1.5"/>
+  <ellipse cx="335" cy="412" rx="196" ry="25" fill="#38261a" opacity=".16" filter="url(#blur)"/>
+
+  <!-- rear legs and frame -->
+  <path d="M406 309 426 303 457 414 438 420Z" fill="url(#wood)"/>
+  <path d="M446 309 462 304 484 401 467 406Z" fill="#6b4227"/>
+  <path d="M223 328 242 325 216 419 196 422Z" fill="url(#wood)"/>
+  <path d="M289 321 307 319 293 405 276 408Z" fill="url(#wood)" opacity=".65"/>
+
+  <!-- back frame -->
+  <path d="M379 298 427 153 459 166 414 307Z" fill="url(#wood)"/>
+  <path d="M405 297 445 165" stroke="#d39b67" stroke-width="3" opacity=".45"/>
+  <path d="M369 296 420 145 437 151 386 302Z" fill="url(#woodLight)" opacity=".45"/>
+
+  <!-- back cushion -->
+  <path d="M389 292c-8-36-2-83 23-119 12-18 30-25 48-17 21 9 27 30 18 55l-30 86c-7 21-28 31-47 22-7-4-11-14-12-27Z" fill="url(#cushion)"/>
+  <path d="M402 278c-5-32 1-71 22-101 9-13 21-18 32-14" fill="none" stroke="#fff9f0" stroke-width="2" opacity=".6"/>
+  <path d="M418 297c5 10 18 13 29 7" fill="none" stroke="#b99f80" stroke-width="1.5" opacity=".55"/>
+
+  <!-- seat frame -->
+  <path d="M203 312 391 287 437 323 245 351Z" fill="#7d4e2f"/>
+  <path d="M203 312 391 287 437 323 437 340 245 369 203 330Z" fill="url(#wood)"/>
+  <path d="M203 312 245 351 245 369 203 330Z" fill="#603a23"/>
+
+  <!-- seat cushion -->
+  <path d="M220 303c35-7 111-19 161-24 20-2 34 7 39 20 4 12-3 24-20 28-46 10-111 20-151 24-22 2-37-7-40-20-3-12 2-23 11-28Z" fill="url(#cushion)"/>
+  <path d="M226 308c39-8 102-18 150-23 13-2 24 2 30 8" fill="none" stroke="#fff9f0" stroke-width="2.2" opacity=".65"/>
+  <path d="M230 333c47-8 109-18 155-24" fill="none" stroke="#b99f80" stroke-width="1.6" opacity=".5"/>
+
+  <!-- armrest -->
+  <path d="M244 289c50-9 112-16 165-21" stroke="url(#woodLight)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M244 289c50-9 112-16 165-21" stroke="#e0ad78" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+  <path d="M256 294 244 337" stroke="url(#wood)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M402 273 414 315" stroke="url(#wood)" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- front legs -->
+  <path d="M246 348 266 345 248 421 228 424Z" fill="url(#woodLight)"/>
+  <path d="M431 326 450 323 470 409 451 412Z" fill="url(#woodLight)"/>
+  <path d="M246 348 266 345 265 358 246 361Z" fill="#d9a16d" opacity=".6"/>
+  <path d="M431 326 450 323 449 336 431 339Z" fill="#d9a16d" opacity=".6"/>
+
+  <!-- crossbar -->
+  <path d="M232 383 455 354 455 364 232 393Z" fill="url(#wood)" opacity=".8"/>
+  <path d="M239 380 447 352" stroke="#d49b66" stroke-width="1.3" opacity=".4"/>
+
+  <!-- pillow -->
+  <path d="M350 282c8-13 22-18 34-12 11 5 14 17 6 27-7 10-20 13-31 7-10-5-15-13-9-22Z" fill="#b9704b" opacity=".9"/>
+  <path d="M356 282c6-6 13-8 19-5" fill="none" stroke="#df9b76" stroke-width="1.5" opacity=".7"/>
+</svg>

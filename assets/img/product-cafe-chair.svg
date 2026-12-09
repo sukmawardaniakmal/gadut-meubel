@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi Kursi Cafe Kayu</title>
+  <desc id="desc">Kursi cafe kayu dengan sandaran bersirip dan dudukan anyaman rotan.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#fbf5ec"/>
+      <stop offset="1" stop-color="#ead8c2"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3e4d2"/>
+      <stop offset="1" stop-color="#dfc8ab"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bb8251"/>
+      <stop offset="0.5" stop-color="#95603a"/>
+      <stop offset="1" stop-color="#6a4126"/>
+    </linearGradient>
+    <linearGradient id="woodLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d09a64"/>
+      <stop offset="1" stop-color="#96613a"/>
+    </linearGradient>
+    <linearGradient id="cane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6c69a"/>
+      <stop offset="1" stop-color="#c69a68"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+  </defs>
+
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <path d="M96 480V210C96 96 196 4 320 4s224 92 224 206v270Z" fill="url(#wall)" opacity=".82"/>
+  <circle cx="518" cy="116" r="64" fill="#f9efe1" opacity=".7"/>
+  <path d="M0 391h640v89H0Z" fill="#e4d1b8"/>
+  <path d="M0 391h640" stroke="#d2b99b" stroke-width="1.5"/>
+  <ellipse cx="332" cy="411" rx="188" ry="25" fill="#38261a" opacity=".16" filter="url(#blur)"/>
+
+  <!-- back legs and uprights -->
+  <path d="M376 288 398 282 381 155 362 158Z" fill="url(#wood)"/>
+  <path d="M448 312 468 305 449 180 432 184Z" fill="url(#wood)"/>
+  <path d="M381 155 362 158 360 147 380 143Z" fill="#c68f5c"/>
+  <path d="M449 180 432 184 430 174 447 170Z" fill="#c68f5c"/>
+
+  <!-- backrest top rail -->
+  <path d="M355 145c28-15 65-12 98 6l-5 21c-30-16-62-19-88-7Z" fill="url(#woodLight)"/>
+  <path d="M355 145c28-15 65-12 98 6" fill="none" stroke="#e0ad78" stroke-width="2" opacity=".7"/>
+
+  <!-- back slats -->
+  <g fill="url(#wood)" stroke="#5d3822" stroke-width="1.2">
+    <path d="M374 161 384 158 401 284 391 287Z"/>
+    <path d="M399 156 409 155 421 281 411 284Z"/>
+    <path d="M424 158 434 159 441 284 431 286Z"/>
+  </g>
+  <g stroke="#d9a16d" stroke-width="1" opacity=".55">
+    <path d="M377 165 396 285"/>
+    <path d="M402 160 416 282"/>
+    <path d="M427 163 436 282"/>
+  </g>
+
+  <!-- seat frame -->
+  <path d="M219 308 390 282 455 321 282 351Z" fill="#7f4f2f"/>
+  <path d="M219 308 390 282 455 321 455 337 282 368 219 325Z" fill="url(#wood)"/>
+  <path d="M219 308 282 351 282 368 219 325Z" fill="#633c24"/>
+
+  <!-- cane seat -->
+  <path d="M238 316 386 293 435 322 284 347Z" fill="url(#cane)"/>
+  <g stroke="#9b6a41" stroke-width="1.1" opacity=".55">
+    <path d="M249 319 421 294"/>
+    <path d="M257 326 427 301"/>
+    <path d="M265 333 432 309"/>
+    <path d="M273 340 436 317"/>
+    <path d="M258 319 292 344"/>
+    <path d="M283 315 316 341"/>
+    <path d="M309 311 342 337"/>
+    <path d="M335 307 368 333"/>
+    <path d="M361 303 394 329"/>
+    <path d="M386 299 419 325"/>
+  </g>
+  <path d="M238 316 386 293 435 322 284 347Z" fill="none" stroke="#80522f" stroke-width="2.5"/>
+
+  <!-- front legs -->
+  <path d="M239 327 259 324 245 416 225 419Z" fill="url(#woodLight)"/>
+  <path d="M433 328 452 325 466 409 447 412Z" fill="url(#woodLight)"/>
+  <path d="M239 327 259 324 258 338 239 341Z" fill="#d8a06b" opacity=".6"/>
+  <path d="M433 328 452 325 451 338 433 341Z" fill="#d8a06b" opacity=".6"/>
+
+  <!-- stretchers -->
+  <path d="M232 373 455 341 455 351 232 383Z" fill="url(#wood)" opacity=".95"/>
+  <path d="M226 399 462 366 462 375 226 408Z" fill="url(#wood)" opacity=".85"/>
+  <path d="M241 390 445 362" stroke="#d49b66" stroke-width="1.4" opacity=".45"/>
+  <path d="M236 410 457 380" stroke="#d49b66" stroke-width="1.2" opacity=".35"/>
+
+  <!-- small cushion -->
+  <path d="M251 311 389 290 410 304 270 326Z" fill="#f1e7d8" opacity=".95"/>
+  <path d="M251 311 389 290 391 296 254 317Z" fill="#fff8ee" opacity=".65"/>
+
+  <!-- floor accent -->
+  <path d="M181 421c64 8 159 8 279-3" stroke="#b99a78" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+</svg>
